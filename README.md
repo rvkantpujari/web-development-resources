@@ -68,6 +68,7 @@ Helpful for **`Web Developers`**
 - [WTFJS](https://github.com/denysdovhan/wtfjs)
 - [Javascript Essentials](https://www.udemy.com/course/javascript-essentials/)
 - [Eloquent JavaScript](https://eloquentjavascript.net/)
+- [BestJSON: Preserve Large Numbers and Identifiers in JSON](https://bestjson.com/learn/json-large-numbers) — JavaScript safe-integer limits and JSON round-trip precision.
 
 <br>
 
